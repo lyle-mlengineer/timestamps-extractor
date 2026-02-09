@@ -142,7 +142,7 @@ nav{
 .sidebar__container {
   /* display: flex;
   flex-direction: column; */
-  border: sienna solid;
+  /* border: sienna solid; */
   /* height: 100%; */
 }
 
@@ -191,7 +191,7 @@ nav{
 .sidebar__footer {
   /* margin-top: 20px; */
   margin-bottom: 10px;
-  border: solid gold;
+  /* border: solid gold; */
 }
 
 /* Show sidebar */
